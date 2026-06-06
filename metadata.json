@@ -1,0 +1,6 @@
+{
+  "name": "Abua Hak News",
+  "description": "A digital news portal covering breaking news, regional updates, and national bulletins from Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
