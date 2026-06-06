@@ -109,7 +109,7 @@ export default function Footer({ onNavigate, lang }: FooterProps) {
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-red-600 shrink-0" />
-              <span>+91 651-XXXX-XXX / +91 XXXXX XXXXX</span>
+              <span>+91 9304589601</span>
             </li>
           </ul>
         </div>

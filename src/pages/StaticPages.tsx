@@ -125,7 +125,7 @@ export default function StaticPages({ pageType, onNavigate, lang }: StaticPagesP
               <Phone className="w-6 h-6 text-sky-600 mx-auto mb-2" />
               <h4 className="font-bold text-sm text-gray-800 dark:text-zinc-100 mb-1">{t.contactPhoneTitle}</h4>
               <p className="text-xs text-gray-500 dark:text-zinc-400">
-                {t.contactPhoneVal}<br/>+91 9431X-XXXXX
+                {t.contactPhoneVal}<br/>+91 9304589601
               </p>
             </div>
           </div>
